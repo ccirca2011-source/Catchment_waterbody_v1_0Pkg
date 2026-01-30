@@ -1,0 +1,8 @@
+geopandas
+shapely
+pyproj
+rtree
+openpyxl
+requests
+pandas
+pyinstaller
